@@ -1,0 +1,70 @@
+Handle,List,Category,Priority,Notes
+@briankrebs,Cyber Influencers,cyber_influencers,critical,"Investigation journalist, breach reporting benchmark"
+@troyhunt,Cyber Influencers,cyber_influencers,critical,"Have I Been Pwned founder, leak data authority"
+@SwiftOnSecurity,Cyber Influencers,cyber_influencers,critical,"1M+ followers, humor + dry content, security phenomenon"
+@mikko,Cyber Influencers,cyber_influencers,critical,"WithSecure Chief Research Officer, 30 years experience"
+@gcluley,Cyber Influencers,cyber_influencers,high,"Independent blogger + podcast,吐槽式点评"
+@DanielMiessler,Cyber Influencers,cyber_influencers,high,Security + AI crossover gold mine
+@maddiestone,Cyber Influencers,cyber_influencers,high,"Apple Security Researcher, 0day disclosure frequent"
+@k8em0,Cyber Influencers,cyber_influencers,high,"Katie Moussouris,漏洞赏金教母"
+@k3r3n3,Cyber Influencers,cyber_influencers,high,"Keren Elazari, TED speaker + emerging threats"
+@_freakyclown_,Cyber Influencers,cyber_influencers,high,Social engineering + red team practice
+@C_C_Krebs,Cyber Influencers,cyber_influencers,high,"Former CISA Director, now SentinelOne"
+@HackingDave,Cyber Influencers,cyber_influencers,high,"Dave Kennedy, Metasploit/Pentest tools"
+@schneierblog,Cyber Influencers,cyber_influencers,high,"Bruce Schneier, encryption/policy guru"
+@santos_lista,Cyber Influencers,cyber_influencers,medium,0day disclosure very active 2025-2026
+@campuscodi,Cyber Influencers,cyber_influencers,medium,"Security journalist, fast vulnerability reporting"
+@malwrhunterteam,Cyber Influencers,cyber_influencers,medium,Malware analysis community core
+@PoeticStuffer,Cyber Influencers,cyber_influencers,medium,Malware analysis rising star
+@CrowdStrike,Cyber Companies & Orgs,cyber_companies,critical,"Global top EDR, Falcon report"
+@PaloAltoNtwks,Cyber Companies & Orgs,cyber_companies,critical,Unit 42 threat intelligence
+@TheHackersNews,Cyber Companies & Orgs,cyber_companies,critical,"News aggregation, fastest"
+@Mandiant,Cyber Companies & Orgs,cyber_companies,critical,"Google subsidiary, APT reports"
+@CiscoSecure,Cyber Companies & Orgs,cyber_companies,high,Enterprise security
+@SentinelOne,Cyber Companies & Orgs,cyber_companies,high,Singularity platform
+@kaspersky,Cyber Companies & Orgs,cyber_companies,high,@e_kaspersky personal + company
+@DarkReading,Cyber Companies & Orgs,cyber_companies,high,Industry media
+@rapid7,Cyber Companies & Orgs,cyber_companies,high,Vulnerability scanning/research
+@CISAJen,Cyber Companies & Orgs,cyber_companies,high,"US official alerts, fastest government"
+@CISAgov,Cyber Companies & Orgs,cyber_companies,high,CISA official account
+@Malwarebytes,Cyber Companies & Orgs,cyber_companies,medium,Endpoint protection
+@TrendMicro,Cyber Companies & Orgs,cyber_companies,medium,Enterprise security
+@Sophos,Cyber Companies & Orgs,cyber_companies,medium,Security company
+@McAfee,Cyber Companies & Orgs,cyber_companies,medium,Consumer + enterprise security
+@Symantec,Cyber Companies & Orgs,cyber_companies,medium,Broadcom security
+@karpathy,AI Influencers,ai_influencers,critical,"Former OpenAI/Tesla, LLM teaching benchmark"
+@sama,AI Influencers,ai_influencers,critical,OpenAI CEO
+@ylecun,AI Influencers,ai_influencers,critical,"Meta Chief AI Scientist, often critical"
+@AndrewYNg,AI Influencers,ai_influencers,critical,Stanford/DeepLearning.AI
+@rowancheung,AI Influencers,ai_influencers,critical,"The Rundown founder, weekly AI news aggregator"
+@OfficialLoganK,AI Influencers,ai_influencers,critical,Former OpenAI Developer Relations
+@demishassabis,AI Influencers,ai_influencers,critical,DeepMind CEO
+@GaryMarcus,AI Influencers,ai_influencers,high,"AI critical, points out problems sharply"
+@drfeifei,AI Influencers,ai_influencers,high,Stanford Human-Centered AI
+@lexfridman,AI Influencers,ai_influencers,high,Podcast + deep dialogue
+@goodside,AI Influencers,ai_influencers,high,"LLM prompt injection expert, AI security core"
+@swyx,AI Influencers,ai_influencers,high,"AI Engineer, DevRel trend observer"
+@jxmn_,AI Influencers,ai_influencers,high,Alignment research community rising star
+@sarahocker,AI Influencers,ai_influencers,high,AI policy + governance
+@ylecun,AI Influencers,ai_influencers,medium,Already listed above - duplicate check
+@Hardmaru,AI Influencers,ai_influencers,medium,"Researcher, AI writing"
+@fchollet,AI Influencers,ai_influencers,medium,"Keras author, Google"
+@ChrisJ,AI Influencers,ai_influencers,medium,AI21 Labs founder
+@aidanism,AI Influencers,ai_influencers,medium,AI memes + insights
+@OpenAI,AI Companies & Labs,ai_companies,critical,"GPT, o1, GPT-5 coming"
+@AnthropicAI,AI Companies & Labs,ai_companies,critical,Claude series + safety focus
+@xai,AI Companies & Labs,ai_companies,critical,Grok official
+@GoogleDeepMind,AI Companies & Labs,ai_companies,critical,"Gemini, AlphaFold"
+@GoogleAI,AI Companies & Labs,ai_companies,critical,Google AI official
+@NVIDIAAI,AI Companies & Labs,ai_companies,critical,NVIDIA AI focused
+@MetaAI,AI Companies & Labs,ai_companies,high,"Llama, AI research"
+@GroqInc,AI Companies & Labs,ai_companies,high,Fastest inference
+@deepmind,AI Companies & Labs,ai_companies,high,Old account still active
+@MicrosoftAI,AI Companies & Labs,ai_companies,high,Microsoft AI division
+@AmazonAWS,AI Companies & Labs,ai_companies,high,AWS AI services
+@HuggingFace,AI Companies & Labs,ai_companies,medium,Model hub
+@StabilityAI,AI Companies & Labs,ai_companies,medium,Stable Diffusion
+@Midjourney,AI Companies & Labs,ai_companies,medium,Image generation
+@PerplexityAI,AI Companies & Labs,ai_companies,medium,AI search
+@Cohere,AI Companies & Labs,ai_companies,medium,Enterprise LLMs
+@AI21Labs,AI Companies & Labs,ai_companies,medium,Jurassic models
